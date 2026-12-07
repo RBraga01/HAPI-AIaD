@@ -6,6 +6,10 @@ HAPI is a robotic test station I'm developing to help AI coding agents interact 
 
 The station combines the movement system of an existing 3D printer with interchangeable tools and adjustable device holders. My goal is to control the station manually, let agents perform routine tests and approve individual physical actions remotely when my input is needed.
 
+![HAPI AIaD laboratory test station concept](docs/evidence/hapi-test-station.webp)
+
+*Concept render of the proposed test station.*
+
 ## Current development
 
 ![HAPI AIaD motion control dashboard](docs/evidence/hapi-desktop.webp)
@@ -36,6 +40,12 @@ For the [element14 Rise of the Robots challenge](https://community.element14.com
 The NEMA 11 stepper motors and continuous-rotation microservos supplied with the kit can be used for fine positioning and button operation. I'll select the actuators and sensors according to the needs of each tool.
 
 Adjustable 3D-printed fixtures will accommodate different device sizes and button locations.
+
+## System architecture
+
+![HAPI AIaD high-level system architecture](docs/architecture/hapi-system-architecture.webp)
+
+*Planned system architecture, including the NXP-controlled interaction tools and future extensions.*
 
 ## Roadmap
 
